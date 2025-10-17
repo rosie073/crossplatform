@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chuchu • Vehicle Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="brand">
+    <h1> </h1>
+  </header>
+
+  <main class="card-shell">
+    <div class="card-title-row">
+      <h2 class="shell-title">Vehicle Dashboard</h2>
+    </div>
+
+    <section class="dashboard">
+  
+  <article class="card panel engine-status" aria-label="Engine Status">
+    <h3 class="panel-title">⚙️ Engine Status</h3>
+
+    <div class="engine-indicator">
+      <span id="indicatorLight" class="light off" aria-hidden="true"></span>
+      <span id="engineText" class="engine-text">Engine Off</span>
+    </div>
+
+    <p id="distance" class="metric">Distance: 0.00 km</p>
+    <p id="fuel" class="metric">Fuel: 100%</p>
+
+    <canvas id="speedGauge" width="220" height="220" aria-label="Speed Gauge"></canvas>
+  </article>
+
+  
+  <article class="card panel vehicle-functions" aria-label="Vehicle Functions">
+    <h3 class="panel-title">🚗 Vehicle Functions</h3>
+    <button id="btnStart" class="btn btn-primary">Start Engine</button>
+    <button id="btnStop" class="btn btn-primary">Stop Engine</button>
+    <button id="btnAccelerate" class="btn btn-primary">Accelerate</button>
+    <button id="btnBrake" class="btn btn-primary">Brake</button>
+    <button id="btnRefuel" class="btn btn-primary">Refuel +20%</button>
+  </article>
+
+ 
+  <article class="card panel activity-log" aria-label="Activity Log">
+    <h3 class="panel-title">🔔 Activity Log</h3>
+    <div id="logContainer" class="log-container">
+      <p>System Ready ✅</p>
+    </div>
+  </article>
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
